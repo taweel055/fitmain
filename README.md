@@ -1,6 +1,15 @@
-# Cafe POS System
+# Cafe POS System (Perfect for Gyms!)
 
-A comprehensive Point of Sale (POS) system for cafes with integrated recipe management, ingredient tracking, and automatic cost/nutritional calculations.
+A comprehensive Point of Sale (POS) system designed for cafes, gyms, and fitness centers with integrated recipe management, ingredient tracking, and automatic cost/nutritional calculations.
+
+**Perfect for selling:**
+- Protein shakes & smoothies
+- Protein yogurt bowls
+- Protein cheesecakes & desserts
+- Pre/post-workout drinks
+- Healthy meal prep items
+
+> 🏋️ **Running a gym?** See [GYM_SETUP_GUIDE.md](GYM_SETUP_GUIDE.md) for quick start with pre-loaded protein products!
 
 ## Features
 
@@ -60,7 +69,18 @@ The system automatically calculates:
    cd ..
    ```
 
-4. **Start the development servers**
+4. **Load sample data (Optional but Recommended for Gyms)**
+   ```bash
+   npm run seed
+   ```
+   This will populate your database with:
+   - 20 gym-focused ingredients (protein powders, Greek yogurt, fruits, etc.)
+   - 10 pre-made recipes (protein shakes, yogurt bowls, cheesecakes)
+   - 10 menu items with automatic pricing and macros
+
+   Perfect for getting started quickly!
+
+5. **Start the development servers**
 
    Option 1 - Run both servers concurrently:
    ```bash
@@ -288,6 +308,7 @@ fitmain/
 - `npm run dev:all` - Start both servers concurrently
 - `npm run build` - Build React app for production
 - `npm run install:all` - Install all dependencies
+- `npm run seed` - Load sample gym/fitness products into database
 
 ## Production Deployment
 

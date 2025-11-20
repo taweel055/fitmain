@@ -9,9 +9,10 @@
     "client": "cd client && npm start",
     "dev:all": "concurrently \"npm run dev\" \"npm run client\"",
     "build": "cd client && npm run build",
-    "install:all": "npm install && cd client && npm install"
+    "install:all": "npm install && cd client && npm install",
+    "seed": "node server/seedData.js"
   },
-  "keywords": ["pos", "cafe", "recipe", "ingredients", "restaurant"],
+  "keywords": ["pos", "gym", "recipe", "ingredients", "protein", "fitness"],
   "author": "",
   "license": "MIT",
   "dependencies": {
